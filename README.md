@@ -1,24 +1,24 @@
-# 🚀 Job Application Tracker
+# Job Application Tracker
 
 A full-stack web application to track your job applications, built with Python Flask, SQLite, HTML, CSS and JavaScript.
 
-## ✨ Features
+## Features
 
-- ➕ Add job applications with company, role, location, date, status and notes
-- 📊 Dashboard with stats (Total, Applied, Interview, Offer, Rejected)
-- 🔄 Update application status with one click
-- 🗑️ Delete applications
-- 🌐 Link to job posting URL
-- 🎨 Beautiful dark themed UI
+- Add job applications with company, role, location, date, status and notes
+- Dashboard with stats (Total, Applied, Interview, Offer, Rejected)
+- Update application status with one click
+- Delete applications
+- Link to job posting URL
+- Beautiful dark themed UI
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Backend:** Python, Flask
 - **Database:** SQLite
 - **Frontend:** HTML, CSS, JavaScript
 - **Version Control:** Git & GitHub
 
-## 🚀 How to Run
+## How to Run
 
 1. Clone the repository
    `git clone https://github.com/pujanrasaili/job-tracker.git`
@@ -38,7 +38,7 @@ A full-stack web application to track your job applications, built with Python F
 
 6. Open browser and go to `http://127.0.0.1:5000`
 
-## 👨‍💻 Author
+## Author
 
 **Pujan Rasaili**
 BSc Honours Software Engineering - University of Bedfordshire
